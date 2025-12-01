@@ -1,0 +1,106 @@
+/* ===== SECTION ABOUT ===== */
+#about {
+    font-family: inherit;
+    margin: 140px auto 80px;
+    background: #fafafa;
+    padding: 0 7%;
+}
+
+/* Judul & teks sejarah */
+.about-title {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 75px;
+}
+
+.about-title h1 {
+    font-size: 34px;
+    font-weight: 800;
+    color: #222;
+    letter-spacing: .5px;
+}
+
+.about-title h1 span {
+    color: #ff2b2b;   
+    font-weight: 800;         
+}
+
+.about-title p {
+    font-size: 15px;
+    line-height: 1.55;
+    text-align: justify;         
+    color: #000000;
+    margin-top: 18px;
+    font-weight: 500;
+    
+}
+
+/* Visi & Misi */
+.visi-misi {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    max-width: 1000px;
+    margin: 0 auto;
+    font-weight: 500;
+}
+
+/* Card */
+.card {
+    flex: 1;
+    background: #ffffff;
+    padding: 38px;
+    border-radius: 22px;
+    backdrop-filter: blur(4px);
+   box-shadow: 0 25px 55px rgba(0, 0, 0, 0.25);
+    transition: .28s ease;
+}
+.card:hover {
+  
+    transform: translateY(-10px); 
+    box-shadow: 0 25px 55px rgb(255, 0, 0);
+}
+
+/* Heading Visi & Misi */
+.visi h2,
+.misi h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ff002b;
+    margin-bottom: 12px;
+    
+}
+
+/* List misi */
+.misi ul {
+    margin-left: 22px;
+    line-height: 1.65;
+    color: #222;
+}
+
+/* ===== Animasi Fade + Slide Up ===== */
+@keyframes fadeUp {
+    from { opacity:0; transform:translateY(30px); }
+    to   { opacity:1; transform:translateY(0); }
+}
+
+.about-title,.visi,.misi { 
+    opacity:0; animation:fadeUp .9s ease-out forwards; 
+}
+
+.about-title { animation-delay:.2s; }
+.visi         { animation-delay:.45s; }
+.misi         { animation-delay:.65s; }
+
+/* ===== Mobile responsive ===== */
+@media (max-width: 768px) {
+    #about { margin-top: 130px; padding: 0 6%; }
+
+    .visi-misi { flex-direction: column; gap: 25px; }
+    .card { padding: 28px 24px; border-radius: 18px; }
+}
+
+@media (max-width: 480px) {
+    .about-title h1 { font-size: 26px; }
+    .about-title p  { font-size: 14px; }
+}

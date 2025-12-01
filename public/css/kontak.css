@@ -1,0 +1,215 @@
+/* ===================== KONTAK KAMI PAGE ===================== */
+
+.contact-page {
+    max-width: 1100px;
+    margin: 140px auto 80px;      /* jarak mirip section lain */
+    padding: 0 7%;
+    background: #fafafa;
+    
+}
+
+/* Header */
+.contact-header {
+    text-align: center;
+    margin-bottom: 35px;
+    
+}
+.contact-header h1 {
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: #222;
+    letter-spacing: .4px;
+}
+.contact-header h1 span {
+    color: #ff2b2b; 
+    font-weight: 800;              /* sama kayak .hero-text h1 span */
+}
+.contact-header p {
+    font-size: 14px;
+    color: #000000;
+     max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.55;
+    text-align: justify;
+    font-weight: 500;          /* mirip .subtitle */
+}
+
+/* Grid 2 kolom */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 1.1fr;
+    gap: 24px;
+    align-items: flex-start;
+    
+}
+
+/* Judul kecil kiri / kanan */
+.contact-left h2,
+.contact-right h2 {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    color: #ff002b;               /* accent merah */
+}
+
+/* Card kontak */
+.contact-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: 20px;
+    background: #ffffff;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 10px 26px rgba(0,0,0,0.06);
+    margin-bottom: 12px;
+    transition: .25s ease;
+}
+.contact-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 25px 55px rgb(255, 0, 0);
+}
+.icon-circle {
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffe5ea;
+    font-size: 18px;
+}
+.contact-card h3 {
+    font-size: 14px;
+    margin: 0 0 4px;
+    font-weight: 800;
+}
+.contact-card p {
+    font-size: 13px;
+    margin: 0;
+    color: #555;
+    font-weight: 500;
+}
+
+/* Map box */
+.contact-map-box {
+    margin-top: 16px;
+}
+.map-placeholder {
+    border-radius: 20px;
+    background: #f3f5fb;
+    border: 1px dashed #cdd4ee;
+    height: 190px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #777;
+    font-size: 13px;
+    font-weight: 500;
+}
+.map-pin {
+    font-size: 26px;
+    margin-bottom: 6px;
+}
+
+/* Form kanan */
+.contact-form {
+    background: #ffffff;
+    border-radius: 22px;
+    padding: 20px 20px 22px;
+    box-shadow: 0 10px 26px rgba(0,0,0,0.06);
+    backdrop-filter: blur(4px);
+    transition: .25s ease;
+    font-weight: 500;
+    
+}
+.contact-form:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 25px 55px rgb(255, 0, 0);
+}
+.form-group {
+    margin-bottom: 12px;
+}
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #333;
+}
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid #d4d9ee;
+    padding: 9px 10px;
+    font-size: 13px;
+    outline: none;
+    transition: 0.2s;
+    font-family: inherit;
+    background: #fafbff;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #ff002b;
+    box-shadow: 0 0 0 2px rgba(255,0,43,0.15);
+    background: #fff;
+}
+
+/* Tombol submit – gaya mirip hero-btn */
+.btn-contact-submit {
+    display: block;
+    width: 100%;
+    border: 2px solid #ff002b;
+    border-radius: 999px;
+    background: #ff002b;
+    color: #fff;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 10px 0;
+    margin-top: 8px;
+    cursor: pointer;
+    transition: 0.22s;
+}
+.btn-contact-submit:hover {
+    background: #fff;
+    color: #ff002b;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(255,0,43,0.30);
+}
+
+/* ===== Animasi Fade Up biar senada sama section lain ===== */
+@keyframes contactFadeUp {
+    from { opacity:0; transform: translateY(28px); }
+    to   { opacity:1; transform: translateY(0); }
+}
+
+.contact-header,
+.contact-left,
+.contact-right {
+    opacity: 0;
+    animation: contactFadeUp .85s ease-out forwards;
+}
+.contact-header { animation-delay: .15s; }
+.contact-left   { animation-delay: .35s; }
+.contact-right  { animation-delay: .5s; }
+
+/* ===================== RESPONSIVE ===================== */
+
+@media (max-width: 900px) {
+    .contact-page {
+        margin: 120px auto 60px;
+        padding: 0 6%;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-form {
+        padding: 18px 16px 20px;
+    }
+}
